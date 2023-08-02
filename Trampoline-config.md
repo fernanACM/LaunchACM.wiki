@@ -29,7 +29,8 @@ Trampoline:
 * Trampoline per worlds
 > Trampoline adjustments per worlds, height change and sound.
 ```yml
-trampoline:
+Trampoline:
+  trampoline:
     # [EXAMPLE]:
     # worldName:
     #   height: 3
