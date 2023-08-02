@@ -19,3 +19,34 @@ Settings:
   particle: true
 ```
 
+* Sound
+> It is only to activate / deactivate the sound in the launchpads or the trampoline
+```yml
+Settings:
+  # ==(SOUNDS)==
+  # Use "true" or "false" to enable/disable this option
+  launchpad-no-sound: true
+  # Use "true" or "false" to enable/disable this option
+  trampoline-no-sound: true
+```
+
+* WorldManager
+> This section allows you to enable/disable the launch pad or springboard features on all worlds using a "whitelist" and "blacklist"
+```yml
+Settings:
+  WorldManager:
+    # Valid modes:
+    # - whitelist
+    # - blacklist
+    mode: whitelist
+    # Add the names of worlds that are in the whitelist
+    worlds-whitelist:
+      - "world"
+      - "world-2"
+      - "ACM"
+    # Add the names of worlds that are in the blacklist
+    worlds-blacklist:
+      - "MinePvP"
+      - "ZonePvP"
+```
+
